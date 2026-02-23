@@ -1,0 +1,15 @@
+! ZEIT.de – Verlagsangebote, Eigenwerbung, Podcasts, Fremd-Promos
+! Last update: 2026-02-17
+
+zeit.de##.zon-teaser__kicker--ad:has-text(Verlagsangebot):upward(article)
+zeit.de##aside.joblisting
+zeit.de##aside.studylisting
+zeit.de##ul[data-vt-section="verlagsangebote"]
+zeit.de##div#nav-headline-verlagsangebote
+
+zeit.de##article:has(a[href*="wiwo.de"])
+zeit.de##article:has(a[href*="/podcast"])
+zeit.de##article:has(a[href*="zeit-reisen"])
+zeit.de##article:has(a[href*="zeitakademie"])
+zeit.de##article:has(a[href*="angebote.zeit.de"])
+zeit.de##article:has(.zon-teaser__kicker:has-text(Anzeige))
